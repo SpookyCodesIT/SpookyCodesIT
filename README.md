@@ -1,6 +1,6 @@
 <a href="https://spookycodes.com"><img src="banner.png" width="100%" alt="Spooky. I build web apps and Discord bots, from idea to launch."></a>
 
-I'm Tancredi. I live in Catania, Italy, I study cyber security and computer engineering, and I build software for gaming communities and small businesses that manage events or orders through chats and scattered spreadsheets.
+I'm Tancredi. I live in Catania, Italy, and I study cyber security and computer engineering with a focus on AI and data science. I build software for gaming communities and small businesses that manage events or orders through chats and scattered spreadsheets.
 
 ### FlawGaming
 
